@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite our ESEM paper:"
+title: "Beyond Rule-Based Mutation Testing: Test-Aware Mutant Generation Using Large Language Models"
+authors:
+  - family-names: "Kiele"
+    given-names: "Nils"
+  - family-names: "Saad"
+    given-names: "Zainab"
+  - family-names: "Wang"
+    given-names: "Zirui"
+  - family-names: "Drew"
+    given-names: "Steve"
+  - family-names: "Ebrahimi Kahou"
+    given-names: "Samira"
+preferred-citation:
+  type: conference-paper
+  title: "Beyond Rule-Based Mutation Testing: Test-Aware Mutant Generation Using Large Language Models"
+  authors:
+    - family-names: "Kiele"
+      given-names: "Nils"
+    - family-names: "Saad"
+      given-names: "Zainab"
+    - family-names: "Wang"
+      given-names: "Zirui"
+    - family-names: "Drew"
+      given-names: "Steve"
+    - family-names: "Ebrahimi Kahou"
+      given-names: "Samira"
+  collection-title: "20th International Symposium on Empirical Software Engineering and Measurement (ESEM 2026)"
+  year: 2026
+  doi: "10.4230/LIPIcs.ESEM.2026.49"
+  url: "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.ESEM.2026.49"
